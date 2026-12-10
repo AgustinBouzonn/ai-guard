@@ -214,7 +214,4 @@ the container).
 
 ## License
 
-Copyright (c) 2026 Agustin Bouzon. All rights reserved.
-
-The source is published to be read. No license is granted to use, copy, modify or distribute it; see
-[LICENSE](LICENSE). To ask for permission, open an issue.
+[MIT](LICENSE), copyright (c) 2026 Agustin Bouzon. Issues and pull requests are welcome.

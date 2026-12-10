@@ -219,7 +219,4 @@ tiene Node, Python ni un cgroup escribible).
 
 ## Licencia
 
-Copyright (c) 2026 Agustin Bouzon. Todos los derechos reservados.
-
-El código se publica para ser leído. No se otorga licencia para usarlo, copiarlo, modificarlo ni
-distribuirlo; ver [LICENSE](LICENSE). Para pedir permiso, abrí un issue.
+[MIT](LICENSE), copyright (c) 2026 Agustin Bouzon. Los issues y pull requests son bienvenidos.
